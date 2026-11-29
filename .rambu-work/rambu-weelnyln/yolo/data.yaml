@@ -1,0 +1,35 @@
+path: D:/KAV/.rambu-work/rambu-weelnyln/yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Balai Pertolongan Pertama
+  1: Banyak Anak-Anak
+  2: Dilarang Belok Kanan
+  3: Dilarang Berhenti
+  4: Dilarang Berjalan Terus
+  5: Dilarang Masuk
+  6: Dilarang Mendahului
+  7: Dilarang Parkir
+  8: Dilarang Putar Balik
+  9: Gereja
+  10: Hati-Hati
+  11: Jalur Penyebrangan
+  12: Lampu Lalu Lintas
+  13: Larangan Kecepatan > 30km/jam
+  14: Larangan Kecepatan > 40km/jam
+  15: Larangan Kendaraan MST > 10 Ton
+  16: Masjid
+  17: Pemberhentian Bus
+  18: Perintah Ikuti Bundaran
+  19: Perintah Jalur Sepeda
+  20: Perintah Lajur Kiri
+  21: Perintah Pilih Satu Jalur
+  22: Persimpangan 3 Prioritas
+  23: Persimpangan 3 Sisi Kanan Prioritas
+  24: Persimpangan 3 Sisi Kiri Prioritas
+  25: Persimpangan Empat
+  26: Putar Balik
+  27: Rumah Sakit
+  28: SPBU
+  29: Tempat Parkir
